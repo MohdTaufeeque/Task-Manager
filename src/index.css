@@ -1,0 +1,17 @@
+:root { font-family: system-ui, sans-serif; }
+.container { max-width: 720px; margin: 2rem auto; padding: 0 1rem; }
+header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem; }
+nav a { text-decoration: none; color: #2563eb; }
+.add-form { display: grid; gap: 0.5rem; margin-bottom: 1rem; }
+.add-form input, .add-form textarea { padding: 0.5rem; border: 1px solid #ddd; border-radius: 6px; }
+.add-form button { padding: 0.5rem 0.75rem; border: none; background: #2563eb; color: white; border-radius: 6px; cursor: pointer; }
+.stats { display: flex; gap: 1rem; align-items: center; margin-bottom: 1rem; }
+.task-list { list-style: none; padding: 0; display: grid; gap: 0.5rem; }
+.task-item { display: flex; align-items: center; justify-content: space-between; border: 1px solid #eee; padding: 0.5rem 0.75rem; border-radius: 6px; }
+.task-main { display: flex; gap: 0.5rem; align-items: center; }
+.task-title { color: #111; text-decoration: none; }
+.done { text-decoration: line-through; color: #6b7280; }
+.task-actions { display: flex; gap: 0.5rem; }
+.task-actions button { padding: 0.35rem 0.6rem; border: 1px solid #ddd; border-radius: 6px; cursor: pointer; }
+.task-actions .danger { border-color: #ef4444; color: #ef4444; }
+.task-detail { display: grid; gap: 0.5rem; }
